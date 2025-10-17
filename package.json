@@ -1,9 +1,9 @@
 {
-  "name": "a7-customer-support-zone",
+  "name": "customer",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://rakibulhasanristak.github.io/Customer_Support/",
+  "homepage": "https://rakibulhasanristak.github.io/Customer/",
   "scripts": {
   "dev": "vite",
   "build": "vite build",
